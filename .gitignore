@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+*.sgy
+*.segy
+!demo_gather.sgy
+!demo_line.sgy
+!Data_Input_SPGather.sgy
+!real_gather.sgy
+*.log
+*.tmp

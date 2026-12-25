@@ -1,0 +1,32 @@
+# Core
+numpy
+pandas
+matplotlib
+scipy
+openpyxl
+# Machine learning
+scikit-learn
+missingno
+# Geophysics data formats
+lasio
+segyio
+segysak
+obspy
+# Visualization
+plotly
+seaborn
+ipywidgets
+geopandas
+# Jupyter / notebook execution
+nbformat
+nbclient
+nbconvert
+ipykernel
+jupyter
+setuptools<81  # keeps pkg_resources for ObsPy 1.4
+# Optional (not installed by default)
+# pygmt    # requires GMT binaries; see 13_GMT_PyGMT/README.md
+# mtpy     # heavy package; see 07_Magnetotelluric_MT/README.md
+# pygimli  # ERT / tomography; see 19_ERT_Forward_Modeling/README.md
+# swspy    # shear-wave splitting; see 23_Shearwave_Splitting_Analysis/README.md
+# EQTransformer  # phase picking; see 23_Shearwave_Splitting_Analysis/README.md

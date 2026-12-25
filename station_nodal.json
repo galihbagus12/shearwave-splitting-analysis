@@ -1,0 +1,1430 @@
+{
+    "N001": {
+        "network": "3M",
+        "latitude": 39.79858672,
+        "longitude": -119.0064092,
+        "elevation_m": 1241.359
+    },
+    "N002": {
+        "network": "3M",
+        "latitude": 39.79909202,
+        "longitude": -119.0059927,
+        "elevation_m": 1242.369
+    },
+    "N003": {
+        "network": "3M",
+        "latitude": 39.79961329,
+        "longitude": -119.0055081,
+        "elevation_m": 1243.346
+    },
+    "N004": {
+        "network": "3M",
+        "latitude": 39.80011921,
+        "longitude": -119.0051728,
+        "elevation_m": 1243.658
+    },
+    "N005": {
+        "network": "3M",
+        "latitude": 39.80074673,
+        "longitude": -119.0045893,
+        "elevation_m": 1245.744
+    },
+    "N006": {
+        "network": "3M",
+        "latitude": 39.80097462,
+        "longitude": -119.003991,
+        "elevation_m": 1248.633
+    },
+    "N007": {
+        "network": "3M",
+        "latitude": 39.80149611,
+        "longitude": -119.0036095,
+        "elevation_m": 1247.984
+    },
+    "N008": {
+        "network": "3M",
+        "latitude": 39.80202166,
+        "longitude": -119.0032918,
+        "elevation_m": 1247.805
+    },
+    "N009": {
+        "network": "3M",
+        "latitude": 39.80253,
+        "longitude": -119.0027725,
+        "elevation_m": 1248.277
+    },
+    "N010": {
+        "network": "3M",
+        "latitude": 39.80305891,
+        "longitude": -119.0022686,
+        "elevation_m": 1249.065
+    },
+    "N011": {
+        "network": "3M",
+        "latitude": 39.80376372,
+        "longitude": -119.0017459,
+        "elevation_m": 1249.923
+    },
+    "N012": {
+        "network": "3M",
+        "latitude": 39.80399062,
+        "longitude": -119.0014344,
+        "elevation_m": 1249.911
+    },
+    "N013": {
+        "network": "3M",
+        "latitude": 39.80459687,
+        "longitude": -119.0011699,
+        "elevation_m": 1250.607
+    },
+    "N014": {
+        "network": "3M",
+        "latitude": 39.80494348,
+        "longitude": -119.0004973,
+        "elevation_m": 1250.611
+    },
+    "N015": {
+        "network": "3M",
+        "latitude": 39.80553898,
+        "longitude": -119.0002121,
+        "elevation_m": 1250.41
+    },
+    "N016": {
+        "network": "3M",
+        "latitude": 39.80595092,
+        "longitude": -118.9996385,
+        "elevation_m": 1251.006
+    },
+    "N017": {
+        "network": "3M",
+        "latitude": 39.80646145,
+        "longitude": -118.9991809,
+        "elevation_m": 1252.524
+    },
+    "N018": {
+        "network": "3M",
+        "latitude": 39.80693547,
+        "longitude": -118.9987583,
+        "elevation_m": 1253.262
+    },
+    "N019": {
+        "network": "3M",
+        "latitude": 39.80742146,
+        "longitude": -118.9982623,
+        "elevation_m": 1254.173
+    },
+    "N020": {
+        "network": "3M",
+        "latitude": 39.80791227,
+        "longitude": -118.997859,
+        "elevation_m": 1254.846
+    },
+    "N021": {
+        "network": "3M",
+        "latitude": 39.80842511,
+        "longitude": -118.9973896,
+        "elevation_m": 1255.6
+    },
+    "N022": {
+        "network": "3M",
+        "latitude": 39.8089228,
+        "longitude": -118.996953,
+        "elevation_m": 1256.833
+    },
+    "N023": {
+        "network": "3M",
+        "latitude": 39.80934179,
+        "longitude": -118.9965432,
+        "elevation_m": 1257.79
+    },
+    "N024": {
+        "network": "3M",
+        "latitude": 39.80983271,
+        "longitude": -118.996115,
+        "elevation_m": 1259.91
+    },
+    "N025": {
+        "network": "3M",
+        "latitude": 39.79882809,
+        "longitude": -119.0069181,
+        "elevation_m": 1238.907
+    },
+    "N026": {
+        "network": "3M",
+        "latitude": 39.79943549,
+        "longitude": -119.0064845,
+        "elevation_m": 1238.826
+    },
+    "N027": {
+        "network": "3M",
+        "latitude": 39.79992745,
+        "longitude": -119.0058086,
+        "elevation_m": 1240.3
+    },
+    "N028": {
+        "network": "3M",
+        "latitude": 39.80065558,
+        "longitude": -119.0054445,
+        "elevation_m": 1240.706
+    },
+    "N029": {
+        "network": "3M",
+        "latitude": 39.80064125,
+        "longitude": -119.0050623,
+        "elevation_m": 1242.847
+    },
+    "N030": {
+        "network": "3M",
+        "latitude": 39.80132573,
+        "longitude": -119.0046457,
+        "elevation_m": 1243.618
+    },
+    "N031": {
+        "network": "3M",
+        "latitude": 39.80209026,
+        "longitude": -119.0040588,
+        "elevation_m": 1244.586
+    },
+    "N032": {
+        "network": "3M",
+        "latitude": 39.80265738,
+        "longitude": -119.0036335,
+        "elevation_m": 1245.177
+    },
+    "N033": {
+        "network": "3M",
+        "latitude": 39.80307513,
+        "longitude": -119.0030978,
+        "elevation_m": 1246.555
+    },
+    "N034": {
+        "network": "3M",
+        "latitude": 39.8033372,
+        "longitude": -119.0028007,
+        "elevation_m": 1247.861
+    },
+    "N035": {
+        "network": "3M",
+        "latitude": 39.80404543,
+        "longitude": -119.0023681,
+        "elevation_m": 1248.517
+    },
+    "N036": {
+        "network": "3M",
+        "latitude": 39.80463717,
+        "longitude": -119.0017565,
+        "elevation_m": 1249.752
+    },
+    "N037": {
+        "network": "3M",
+        "latitude": 39.80499392,
+        "longitude": -119.0013009,
+        "elevation_m": 1249.091
+    },
+    "N038": {
+        "network": "3M",
+        "latitude": 39.8052245,
+        "longitude": -119.0010511,
+        "elevation_m": 1249.549
+    },
+    "N039": {
+        "network": "3M",
+        "latitude": 39.80558778,
+        "longitude": -119.0007382,
+        "elevation_m": 1248.97
+    },
+    "N040": {
+        "network": "3M",
+        "latitude": 39.80603552,
+        "longitude": -119.0003946,
+        "elevation_m": 1249.667
+    },
+    "N041": {
+        "network": "3M",
+        "latitude": 39.80647904,
+        "longitude": -118.9999338,
+        "elevation_m": 1251.678
+    },
+    "N042": {
+        "network": "3M",
+        "latitude": 39.80691478,
+        "longitude": -118.9994763,
+        "elevation_m": 1251.922
+    },
+    "N043": {
+        "network": "3M",
+        "latitude": 39.80749347,
+        "longitude": -118.9990301,
+        "elevation_m": 1252.664
+    },
+    "N044": {
+        "network": "3M",
+        "latitude": 39.80787052,
+        "longitude": -118.998578,
+        "elevation_m": 1253.429
+    },
+    "N045": {
+        "network": "3M",
+        "latitude": 39.80844124,
+        "longitude": -118.9980955,
+        "elevation_m": 1254.212
+    },
+    "N046": {
+        "network": "3M",
+        "latitude": 39.80894573,
+        "longitude": -118.9977036,
+        "elevation_m": 1255.298
+    },
+    "N047": {
+        "network": "3M",
+        "latitude": 39.80951093,
+        "longitude": -118.9972436,
+        "elevation_m": 1256.762
+    },
+    "N048": {
+        "network": "3M",
+        "latitude": 39.80988913,
+        "longitude": -118.9968721,
+        "elevation_m": 1258.053
+    },
+    "N049": {
+        "network": "3M",
+        "latitude": 39.80017957,
+        "longitude": -119.006417,
+        "elevation_m": 1237.623
+    },
+    "N050": {
+        "network": "3M",
+        "latitude": 39.80061948,
+        "longitude": -119.0061127,
+        "elevation_m": 1238.052
+    },
+    "N051": {
+        "network": "3M",
+        "latitude": 39.80115999,
+        "longitude": -119.0057215,
+        "elevation_m": 1239.834
+    },
+    "N052": {
+        "network": "3M",
+        "latitude": 39.80163975,
+        "longitude": -119.0052501,
+        "elevation_m": 1240.801
+    },
+    "N053": {
+        "network": "3M",
+        "latitude": 39.8020771,
+        "longitude": -119.0047132,
+        "elevation_m": 1241.872
+    },
+    "N054": {
+        "network": "3M",
+        "latitude": 39.80272005,
+        "longitude": -119.0042881,
+        "elevation_m": 1242.756
+    },
+    "N055": {
+        "network": "3M",
+        "latitude": 39.80309045,
+        "longitude": -119.0038011,
+        "elevation_m": 1244.003
+    },
+    "N056": {
+        "network": "3M",
+        "latitude": 39.80359693,
+        "longitude": -119.0034378,
+        "elevation_m": 1244.872
+    },
+    "N057": {
+        "network": "3M",
+        "latitude": 39.80398671,
+        "longitude": -119.0029118,
+        "elevation_m": 1246.685
+    },
+    "N058": {
+        "network": "3M",
+        "latitude": 39.80456392,
+        "longitude": -119.0025671,
+        "elevation_m": 1247.898
+    },
+    "N059": {
+        "network": "3M",
+        "latitude": 39.80504009,
+        "longitude": -119.0020318,
+        "elevation_m": 1247.142
+    },
+    "N060": {
+        "network": "3M",
+        "latitude": 39.80544257,
+        "longitude": -119.0017157,
+        "elevation_m": 1249.302
+    },
+    "N061": {
+        "network": "3M",
+        "latitude": 39.80601363,
+        "longitude": -119.0011059,
+        "elevation_m": 1248.534
+    },
+    "N062": {
+        "network": "3M",
+        "latitude": 39.80665848,
+        "longitude": -119.0006201,
+        "elevation_m": 1250.154
+    },
+    "N063": {
+        "network": "3M",
+        "latitude": 39.80704249,
+        "longitude": -119.000265,
+        "elevation_m": 1250.925
+    },
+    "N064": {
+        "network": "3M",
+        "latitude": 39.80736813,
+        "longitude": -118.9998031,
+        "elevation_m": 1251.369
+    },
+    "N065": {
+        "network": "3M",
+        "latitude": 39.80791971,
+        "longitude": -118.9993129,
+        "elevation_m": 1252.126
+    },
+    "N066": {
+        "network": "3M",
+        "latitude": 39.80856864,
+        "longitude": -118.9988624,
+        "elevation_m": 1252.922
+    },
+    "N067": {
+        "network": "3M",
+        "latitude": 39.80892159,
+        "longitude": -118.9984444,
+        "elevation_m": 1253.904
+    },
+    "N068": {
+        "network": "3M",
+        "latitude": 39.80950773,
+        "longitude": -118.9978975,
+        "elevation_m": 1255.293
+    },
+    "N069": {
+        "network": "3M",
+        "latitude": 39.80992287,
+        "longitude": -118.9975292,
+        "elevation_m": 1256.369
+    },
+    "N070": {
+        "network": "3M",
+        "latitude": 39.81039151,
+        "longitude": -118.9970662,
+        "elevation_m": 1257.688
+    },
+    "N071": {
+        "network": "3M",
+        "latitude": 39.80044764,
+        "longitude": -119.0068853,
+        "elevation_m": 1236.44
+    },
+    "N072": {
+        "network": "3M",
+        "latitude": 39.800875,
+        "longitude": -119.006523,
+        "elevation_m": 1238.0
+    },
+    "N074": {
+        "network": "3M",
+        "latitude": 39.80186409,
+        "longitude": -119.00558107,
+        "elevation_m": 1239.247
+    },
+    "N075": {
+        "network": "3M",
+        "latitude": 39.80253091,
+        "longitude": -119.00498674,
+        "elevation_m": 1240.147
+    },
+    "N076": {
+        "network": "3M",
+        "latitude": 39.80336007,
+        "longitude": -119.0042093,
+        "elevation_m": 1242.565
+    },
+    "N077": {
+        "network": "3M",
+        "latitude": 39.80378746,
+        "longitude": -119.0037761,
+        "elevation_m": 1243.579
+    },
+    "N078": {
+        "network": "3M",
+        "latitude": 39.8043496,
+        "longitude": -119.0032483,
+        "elevation_m": 1245.204
+    },
+    "N079": {
+        "network": "3M",
+        "latitude": 39.80688809,
+        "longitude": -119.0012145,
+        "elevation_m": 1249.572
+    },
+    "N080": {
+        "network": "3M",
+        "latitude": 39.80736016,
+        "longitude": -119.0008221,
+        "elevation_m": 1249.786
+    },
+    "N081": {
+        "network": "3M",
+        "latitude": 39.8077644,
+        "longitude": -119.0004005,
+        "elevation_m": 1250.375
+    },
+    "N083": {
+        "network": "3M",
+        "latitude": 39.80882253,
+        "longitude": -118.999518,
+        "elevation_m": 1251.544
+    },
+    "N084": {
+        "network": "3M",
+        "latitude": 39.80929125,
+        "longitude": -118.9989961,
+        "elevation_m": 1252.939
+    },
+    "N085": {
+        "network": "3M",
+        "latitude": 39.80980343,
+        "longitude": -118.9985921,
+        "elevation_m": 1253.855
+    },
+    "N086": {
+        "network": "3M",
+        "latitude": 39.8102336,
+        "longitude": -118.9981864,
+        "elevation_m": 1254.955
+    },
+    "N087": {
+        "network": "3M",
+        "latitude": 39.8107404,
+        "longitude": -118.9975974,
+        "elevation_m": 1256.263
+    },
+    "N088": {
+        "network": "3M",
+        "latitude": 39.80114907,
+        "longitude": -119.0070546,
+        "elevation_m": 1235.266
+    },
+    "N089": {
+        "network": "3M",
+        "latitude": 39.80165671,
+        "longitude": -119.0066258,
+        "elevation_m": 1236.712
+    },
+    "N090": {
+        "network": "3M",
+        "latitude": 39.80215003,
+        "longitude": -119.006164,
+        "elevation_m": 1237.7
+    },
+    "N091": {
+        "network": "3M",
+        "latitude": 39.80261699,
+        "longitude": -119.0056854,
+        "elevation_m": 1238.524
+    },
+    "N092": {
+        "network": "3M",
+        "latitude": 39.80311497,
+        "longitude": -119.0052503,
+        "elevation_m": 1240.086
+    },
+    "N093": {
+        "network": "3M",
+        "latitude": 39.80360391,
+        "longitude": -119.0047863,
+        "elevation_m": 1240.978
+    },
+    "N094": {
+        "network": "3M",
+        "latitude": 39.80416593,
+        "longitude": -119.004453,
+        "elevation_m": 1241.441
+    },
+    "N095": {
+        "network": "3M",
+        "latitude": 39.80449197,
+        "longitude": -119.0036385,
+        "elevation_m": 1243.95
+    },
+    "N096": {
+        "network": "3M",
+        "latitude": 39.80502518,
+        "longitude": -119.0032958,
+        "elevation_m": 1245.118
+    },
+    "N097": {
+        "network": "3M",
+        "latitude": 39.80552507,
+        "longitude": -119.0030666,
+        "elevation_m": 1244.894
+    },
+    "N098": {
+        "network": "3M",
+        "latitude": 39.80576338,
+        "longitude": -119.0023625,
+        "elevation_m": 1248.186
+    },
+    "N099": {
+        "network": "3M",
+        "latitude": 39.8065096,
+        "longitude": -119.0020148,
+        "elevation_m": 1249.572
+    },
+    "N100": {
+        "network": "3M",
+        "latitude": 39.80708942,
+        "longitude": -119.001573,
+        "elevation_m": 1249.203
+    },
+    "N101": {
+        "network": "3M",
+        "latitude": 39.80750886,
+        "longitude": -119.0014183,
+        "elevation_m": 1249.107
+    },
+    "N102": {
+        "network": "3M",
+        "latitude": 39.80777565,
+        "longitude": -119.0009162,
+        "elevation_m": 1249.561
+    },
+    "N103": {
+        "network": "3M",
+        "latitude": 39.80842155,
+        "longitude": -119.0002821,
+        "elevation_m": 1250.473
+    },
+    "N104": {
+        "network": "3M",
+        "latitude": 39.80910216,
+        "longitude": -118.9996891,
+        "elevation_m": 1252.636
+    },
+    "N105": {
+        "network": "3M",
+        "latitude": 39.80948246,
+        "longitude": -118.9993561,
+        "elevation_m": 1252.292
+    },
+    "N106": {
+        "network": "3M",
+        "latitude": 39.81006986,
+        "longitude": -118.9988145,
+        "elevation_m": 1253.813
+    },
+    "N107": {
+        "network": "3M",
+        "latitude": 39.81044195,
+        "longitude": -118.9984867,
+        "elevation_m": 1254.502
+    },
+    "N108": {
+        "network": "3M",
+        "latitude": 39.81094528,
+        "longitude": -118.9981353,
+        "elevation_m": 1255.162
+    },
+    "N109": {
+        "network": "3M",
+        "latitude": 39.7999633,
+        "longitude": -119.0088996,
+        "elevation_m": 1228.907
+    },
+    "N110": {
+        "network": "3M",
+        "latitude": 39.80046158,
+        "longitude": -119.0084423,
+        "elevation_m": 1230.238
+    },
+    "N111": {
+        "network": "3M",
+        "latitude": 39.80099055,
+        "longitude": -119.0079451,
+        "elevation_m": 1232.489
+    },
+    "N112": {
+        "network": "3M",
+        "latitude": 39.80140385,
+        "longitude": -119.0073953,
+        "elevation_m": 1234.252
+    },
+    "N113": {
+        "network": "3M",
+        "latitude": 39.80244796,
+        "longitude": -119.0066282,
+        "elevation_m": 1236.506
+    },
+    "N114": {
+        "network": "3M",
+        "latitude": 39.80340542,
+        "longitude": -119.005732,
+        "elevation_m": 1238.446
+    },
+    "N115": {
+        "network": "3M",
+        "latitude": 39.80390667,
+        "longitude": -119.0052667,
+        "elevation_m": 1240.036
+    },
+    "N116": {
+        "network": "3M",
+        "latitude": 39.80426685,
+        "longitude": -119.0048514,
+        "elevation_m": 1240.346
+    },
+    "N117": {
+        "network": "3M",
+        "latitude": 39.80484971,
+        "longitude": -119.0043929,
+        "elevation_m": 1241.711
+    },
+    "N118": {
+        "network": "3M",
+        "latitude": 39.80522944,
+        "longitude": -119.0039922,
+        "elevation_m": 1242.079
+    },
+    "N119": {
+        "network": "3M",
+        "latitude": 39.80581128,
+        "longitude": -119.0038449,
+        "elevation_m": 1243.333
+    },
+    "N120": {
+        "network": "3M",
+        "latitude": 39.80630665,
+        "longitude": -119.0031036,
+        "elevation_m": 1246.272
+    },
+    "N121": {
+        "network": "3M",
+        "latitude": 39.80680592,
+        "longitude": -119.00268,
+        "elevation_m": 1248.328
+    },
+    "N122": {
+        "network": "3M",
+        "latitude": 39.80739874,
+        "longitude": -119.0023473,
+        "elevation_m": 1248.381
+    },
+    "N123": {
+        "network": "3M",
+        "latitude": 39.80771573,
+        "longitude": -119.0015319,
+        "elevation_m": 1248.738
+    },
+    "N124": {
+        "network": "3M",
+        "latitude": 39.80832123,
+        "longitude": -119.0015184,
+        "elevation_m": 1248.491
+    },
+    "N125": {
+        "network": "3M",
+        "latitude": 39.80878263,
+        "longitude": -119.0007831,
+        "elevation_m": 1249.88
+    },
+    "N126": {
+        "network": "3M",
+        "latitude": 39.80927007,
+        "longitude": -119.0003824,
+        "elevation_m": 1250.533
+    },
+    "N127": {
+        "network": "3M",
+        "latitude": 39.80984692,
+        "longitude": -118.9999709,
+        "elevation_m": 1251.644
+    },
+    "N128": {
+        "network": "3M",
+        "latitude": 39.81024296,
+        "longitude": -118.9994691,
+        "elevation_m": 1252.42
+    },
+    "N129": {
+        "network": "3M",
+        "latitude": 39.81090208,
+        "longitude": -118.9989818,
+        "elevation_m": 1253.917
+    },
+    "N130": {
+        "network": "3M",
+        "latitude": 39.81125668,
+        "longitude": -118.9985681,
+        "elevation_m": 1254.382
+    },
+    "N131": {
+        "network": "3M",
+        "latitude": 39.80019058,
+        "longitude": -119.0093661,
+        "elevation_m": 1227.949
+    },
+    "N132": {
+        "network": "3M",
+        "latitude": 39.80073859,
+        "longitude": -119.0088598,
+        "elevation_m": 1229.449
+    },
+    "N133": {
+        "network": "3M",
+        "latitude": 39.80122787,
+        "longitude": -119.0084496,
+        "elevation_m": 1230.854
+    },
+    "N134": {
+        "network": "3M",
+        "latitude": 39.80172093,
+        "longitude": -119.0080013,
+        "elevation_m": 1232.003
+    },
+    "N135": {
+        "network": "3M",
+        "latitude": 39.80401916,
+        "longitude": -119.005718,
+        "elevation_m": 1239.051
+    },
+    "N136": {
+        "network": "3M",
+        "latitude": 39.80486889,
+        "longitude": -119.0050962,
+        "elevation_m": 1239.681
+    },
+    "N137": {
+        "network": "3M",
+        "latitude": 39.80508377,
+        "longitude": -119.0048669,
+        "elevation_m": 1240.018
+    },
+    "N138": {
+        "network": "3M",
+        "latitude": 39.80540054,
+        "longitude": -119.0044346,
+        "elevation_m": 1241.109
+    },
+    "N139": {
+        "network": "3M",
+        "latitude": 39.80658477,
+        "longitude": -119.0034997,
+        "elevation_m": 1245.531
+    },
+    "N140": {
+        "network": "3M",
+        "latitude": 39.80705213,
+        "longitude": -119.00318,
+        "elevation_m": 1246.932
+    },
+    "N141": {
+        "network": "3M",
+        "latitude": 39.80765747,
+        "longitude": -119.0025762,
+        "elevation_m": 1247.929
+    },
+    "N142": {
+        "network": "3M",
+        "latitude": 39.80813192,
+        "longitude": -119.0021845,
+        "elevation_m": 1247.537
+    },
+    "N143": {
+        "network": "3M",
+        "latitude": 39.80836418,
+        "longitude": -119.0018615,
+        "elevation_m": 1248.154
+    },
+    "N144": {
+        "network": "3M",
+        "latitude": 39.80913032,
+        "longitude": -119.0013329,
+        "elevation_m": 1248.932
+    },
+    "N145": {
+        "network": "3M",
+        "latitude": 39.8094819,
+        "longitude": -119.0008019,
+        "elevation_m": 1249.994
+    },
+    "N146": {
+        "network": "3M",
+        "latitude": 39.81001052,
+        "longitude": -119.0004279,
+        "elevation_m": 1250.269
+    },
+    "N147": {
+        "network": "3M",
+        "latitude": 39.81055695,
+        "longitude": -119.0001292,
+        "elevation_m": 1250.968
+    },
+    "N148": {
+        "network": "3M",
+        "latitude": 39.81097511,
+        "longitude": -118.9994732,
+        "elevation_m": 1252.705
+    },
+    "N149": {
+        "network": "3M",
+        "latitude": 39.81148889,
+        "longitude": -118.9990335,
+        "elevation_m": 1253.508
+    },
+    "N150": {
+        "network": "3M",
+        "latitude": 39.80042488,
+        "longitude": -119.0098601,
+        "elevation_m": 1227.187
+    },
+    "N151": {
+        "network": "3M",
+        "latitude": 39.80101318,
+        "longitude": -119.0093739,
+        "elevation_m": 1228.214
+    },
+    "N152": {
+        "network": "3M",
+        "latitude": 39.80158027,
+        "longitude": -119.008859,
+        "elevation_m": 1229.503
+    },
+    "N153": {
+        "network": "3M",
+        "latitude": 39.80197823,
+        "longitude": -119.0085411,
+        "elevation_m": 1230.513
+    },
+    "N154": {
+        "network": "3M",
+        "latitude": 39.80246697,
+        "longitude": -119.0080587,
+        "elevation_m": 1231.802
+    },
+    "N155": {
+        "network": "3M",
+        "latitude": 39.80336231,
+        "longitude": -119.0071184,
+        "elevation_m": 1234.936
+    },
+    "N156": {
+        "network": "3M",
+        "latitude": 39.80376788,
+        "longitude": -119.0068366,
+        "elevation_m": 1236.043
+    },
+    "N157": {
+        "network": "3M",
+        "latitude": 39.80459345,
+        "longitude": -119.0061564,
+        "elevation_m": 1237.013
+    },
+    "N158": {
+        "network": "3M",
+        "latitude": 39.80489264,
+        "longitude": -119.0058376,
+        "elevation_m": 1238.337
+    },
+    "N159": {
+        "network": "3M",
+        "latitude": 39.805345,
+        "longitude": -119.0055142,
+        "elevation_m": 1238.715
+    },
+    "N160": {
+        "network": "3M",
+        "latitude": 39.80576051,
+        "longitude": -119.0050116,
+        "elevation_m": 1239.268
+    },
+    "N161": {
+        "network": "3M",
+        "latitude": 39.80641,
+        "longitude": -119.00456,
+        "elevation_m": 1241.0
+    },
+    "N162": {
+        "network": "3M",
+        "latitude": 39.80735761,
+        "longitude": -119.003616,
+        "elevation_m": 1244.629
+    },
+    "N163": {
+        "network": "3M",
+        "latitude": 39.80783502,
+        "longitude": -119.0031218,
+        "elevation_m": 1245.336
+    },
+    "N164": {
+        "network": "3M",
+        "latitude": 39.80856587,
+        "longitude": -119.0026156,
+        "elevation_m": 1246.885
+    },
+    "N165": {
+        "network": "3M",
+        "latitude": 39.80972412,
+        "longitude": -119.001557,
+        "elevation_m": 1247.94
+    },
+    "N166": {
+        "network": "3M",
+        "latitude": 39.81000646,
+        "longitude": -119.0011721,
+        "elevation_m": 1248.813
+    },
+    "N167": {
+        "network": "3M",
+        "latitude": 39.8107815,
+        "longitude": -119.0005691,
+        "elevation_m": 1251.187
+    },
+    "N168": {
+        "network": "3M",
+        "latitude": 39.81178593,
+        "longitude": -118.9996624,
+        "elevation_m": 1251.847
+    },
+    "N169": {
+        "network": "3M",
+        "latitude": 39.80080138,
+        "longitude": -119.0103416,
+        "elevation_m": 1226.355
+    },
+    "N170": {
+        "network": "3M",
+        "latitude": 39.80127659,
+        "longitude": -119.0099272,
+        "elevation_m": 1227.561
+    },
+    "N171": {
+        "network": "3M",
+        "latitude": 39.8016801,
+        "longitude": -119.0094056,
+        "elevation_m": 1228.587
+    },
+    "N172": {
+        "network": "3M",
+        "latitude": 39.80228528,
+        "longitude": -119.0088963,
+        "elevation_m": 1229.964
+    },
+    "N173": {
+        "network": "3M",
+        "latitude": 39.80285053,
+        "longitude": -119.0085595,
+        "elevation_m": 1231.2
+    },
+    "N174": {
+        "network": "3M",
+        "latitude": 39.80316297,
+        "longitude": -119.0082185,
+        "elevation_m": 1232.195
+    },
+    "N175": {
+        "network": "3M",
+        "latitude": 39.80373601,
+        "longitude": -119.0076895,
+        "elevation_m": 1233.627
+    },
+    "N176": {
+        "network": "3M",
+        "latitude": 39.80411288,
+        "longitude": -119.0072237,
+        "elevation_m": 1234.588
+    },
+    "N177": {
+        "network": "3M",
+        "latitude": 39.80469785,
+        "longitude": -119.0067579,
+        "elevation_m": 1235.604
+    },
+    "N178": {
+        "network": "3M",
+        "latitude": 39.80513818,
+        "longitude": -119.0062417,
+        "elevation_m": 1236.902
+    },
+    "N179": {
+        "network": "3M",
+        "latitude": 39.80552678,
+        "longitude": -119.0058836,
+        "elevation_m": 1237.733
+    },
+    "N180": {
+        "network": "3M",
+        "latitude": 39.80816142,
+        "longitude": -119.0036992,
+        "elevation_m": 1242.585
+    },
+    "N181": {
+        "network": "3M",
+        "latitude": 39.80920563,
+        "longitude": -119.0028045,
+        "elevation_m": 1245.256
+    },
+    "N182": {
+        "network": "3M",
+        "latitude": 39.8103963,
+        "longitude": -119.0016638,
+        "elevation_m": 1248.573
+    },
+    "N183": {
+        "network": "3M",
+        "latitude": 39.81102054,
+        "longitude": -119.0010336,
+        "elevation_m": 1249.812
+    },
+    "N184": {
+        "network": "3M",
+        "latitude": 39.81151406,
+        "longitude": -119.0005326,
+        "elevation_m": 1250.389
+    },
+    "N185": {
+        "network": "3M",
+        "latitude": 39.81207864,
+        "longitude": -119.0000833,
+        "elevation_m": 1250.801
+    },
+    "N186": {
+        "network": "3M",
+        "latitude": 39.80094529,
+        "longitude": -119.0107832,
+        "elevation_m": 1226.076
+    },
+    "N187": {
+        "network": "3M",
+        "latitude": 39.80141332,
+        "longitude": -119.0103594,
+        "elevation_m": 1226.934
+    },
+    "N188": {
+        "network": "3M",
+        "latitude": 39.80192134,
+        "longitude": -119.0098564,
+        "elevation_m": 1227.971
+    },
+    "N189": {
+        "network": "3M",
+        "latitude": 39.80242044,
+        "longitude": -119.0094327,
+        "elevation_m": 1229.174
+    },
+    "N190": {
+        "network": "3M",
+        "latitude": 39.80288921,
+        "longitude": -119.0090014,
+        "elevation_m": 1230.28
+    },
+    "N191": {
+        "network": "3M",
+        "latitude": 39.80341752,
+        "longitude": -119.0085216,
+        "elevation_m": 1231.721
+    },
+    "N192": {
+        "network": "3M",
+        "latitude": 39.80438433,
+        "longitude": -119.0076074,
+        "elevation_m": 1234.015
+    },
+    "N193": {
+        "network": "3M",
+        "latitude": 39.80494328,
+        "longitude": -119.0071002,
+        "elevation_m": 1234.833
+    },
+    "N194": {
+        "network": "3M",
+        "latitude": 39.80539091,
+        "longitude": -119.0066807,
+        "elevation_m": 1235.578
+    },
+    "N195": {
+        "network": "3M",
+        "latitude": 39.80588077,
+        "longitude": -119.006215,
+        "elevation_m": 1236.807
+    },
+    "N196": {
+        "network": "3M",
+        "latitude": 39.80635647,
+        "longitude": -119.0058105,
+        "elevation_m": 1237.749
+    },
+    "N197": {
+        "network": "3M",
+        "latitude": 39.80729685,
+        "longitude": -119.0048827,
+        "elevation_m": 1239.362
+    },
+    "N198": {
+        "network": "3M",
+        "latitude": 39.807848,
+        "longitude": -119.0044837,
+        "elevation_m": 1240.73
+    },
+    "N199": {
+        "network": "3M",
+        "latitude": 39.8083903,
+        "longitude": -119.0040202,
+        "elevation_m": 1242.495
+    },
+    "N200": {
+        "network": "3M",
+        "latitude": 39.80876761,
+        "longitude": -119.0035422,
+        "elevation_m": 1243.31
+    },
+    "N201": {
+        "network": "3M",
+        "latitude": 39.80929674,
+        "longitude": -119.0030168,
+        "elevation_m": 1244.814
+    },
+    "N202": {
+        "network": "3M",
+        "latitude": 39.8097395,
+        "longitude": -119.0026026,
+        "elevation_m": 1245.887
+    },
+    "N203": {
+        "network": "3M",
+        "latitude": 39.81022091,
+        "longitude": -119.0021471,
+        "elevation_m": 1247.316
+    },
+    "N204": {
+        "network": "3M",
+        "latitude": 39.81072623,
+        "longitude": -119.0017111,
+        "elevation_m": 1248.658
+    },
+    "N205": {
+        "network": "3M",
+        "latitude": 39.81119949,
+        "longitude": -119.0012495,
+        "elevation_m": 1249.388
+    },
+    "N206": {
+        "network": "3M",
+        "latitude": 39.81168161,
+        "longitude": -119.0007929,
+        "elevation_m": 1250.018
+    },
+    "N207": {
+        "network": "3M",
+        "latitude": 39.81227791,
+        "longitude": -119.0002555,
+        "elevation_m": 1250.323
+    },
+    "N208": {
+        "network": "3M",
+        "latitude": 39.79713314,
+        "longitude": -119.0034856,
+        "elevation_m": 1252.846
+    },
+    "N209": {
+        "network": "3M",
+        "latitude": 39.79897105,
+        "longitude": -119.0016747,
+        "elevation_m": 1265.177
+    },
+    "N210": {
+        "network": "3M",
+        "latitude": 39.8010336,
+        "longitude": -118.9999743,
+        "elevation_m": 1263.615
+    },
+    "N211": {
+        "network": "3M",
+        "latitude": 39.80291772,
+        "longitude": -118.9979837,
+        "elevation_m": 1260.768
+    },
+    "N212": {
+        "network": "3M",
+        "latitude": 39.80445151,
+        "longitude": -118.9952234,
+        "elevation_m": 1272.652
+    },
+    "N213": {
+        "network": "3M",
+        "latitude": 39.80668143,
+        "longitude": -118.9945032,
+        "elevation_m": 1269.917
+    },
+    "N214": {
+        "network": "3M",
+        "latitude": 39.80820987,
+        "longitude": -118.993143,
+        "elevation_m": 1272.438
+    },
+    "N215": {
+        "network": "3M",
+        "latitude": 39.79792068,
+        "longitude": -119.0050362,
+        "elevation_m": 1258.11
+    },
+    "N216": {
+        "network": "3M",
+        "latitude": 39.79934577,
+        "longitude": -119.0037505,
+        "elevation_m": 1275.436
+    },
+    "N217": {
+        "network": "3M",
+        "latitude": 39.80129674,
+        "longitude": -119.0018598,
+        "elevation_m": 1258.594
+    },
+    "N218": {
+        "network": "3M",
+        "latitude": 39.8031378,
+        "longitude": -119.0001523,
+        "elevation_m": 1255.495
+    },
+    "N219": {
+        "network": "3M",
+        "latitude": 39.8051675,
+        "longitude": -118.998165,
+        "elevation_m": 1255.796
+    },
+    "N220": {
+        "network": "3M",
+        "latitude": 39.80710062,
+        "longitude": -118.9963653,
+        "elevation_m": 1260.044
+    },
+    "N221": {
+        "network": "3M",
+        "latitude": 39.80903884,
+        "longitude": -118.9946121,
+        "elevation_m": 1267.005
+    },
+    "N222": {
+        "network": "3M",
+        "latitude": 39.80161497,
+        "longitude": -119.0120601,
+        "elevation_m": 1225.548
+    },
+    "N223": {
+        "network": "3M",
+        "latitude": 39.80360191,
+        "longitude": -119.0102238,
+        "elevation_m": 1229.128
+    },
+    "N224": {
+        "network": "3M",
+        "latitude": 39.80553727,
+        "longitude": -119.0084215,
+        "elevation_m": 1232.779
+    },
+    "N225": {
+        "network": "3M",
+        "latitude": 39.80748838,
+        "longitude": -119.0066036,
+        "elevation_m": 1236.975
+    },
+    "N226": {
+        "network": "3M",
+        "latitude": 39.80944467,
+        "longitude": -119.0047791,
+        "elevation_m": 1241.709
+    },
+    "N227": {
+        "network": "3M",
+        "latitude": 39.81139034,
+        "longitude": -119.0029765,
+        "elevation_m": 1245.908
+    },
+    "N228": {
+        "network": "3M",
+        "latitude": 39.81291328,
+        "longitude": -119.0015667,
+        "elevation_m": 1247.353
+    },
+    "N229": {
+        "network": "3M",
+        "latitude": 39.8021392,
+        "longitude": -119.0129771,
+        "elevation_m": 1225.364
+    },
+    "N230": {
+        "network": "3M",
+        "latitude": 39.80374591,
+        "longitude": -119.0117885,
+        "elevation_m": 1227.665
+    },
+    "N231": {
+        "network": "3M",
+        "latitude": 39.80577221,
+        "longitude": -119.0102072,
+        "elevation_m": 1231.104
+    },
+    "N232": {
+        "network": "3M",
+        "latitude": 39.80791027,
+        "longitude": -119.0086076,
+        "elevation_m": 1235.035
+    },
+    "N233": {
+        "network": "3M",
+        "latitude": 39.80387266,
+        "longitude": -119.0080428,
+        "elevation_m": 1232.78
+    },
+    "N234": {
+        "network": "3M",
+        "latitude": 39.81006749,
+        "longitude": -119.0069611,
+        "elevation_m": 1238.637
+    },
+    "N235": {
+        "network": "3M",
+        "latitude": 39.81215816,
+        "longitude": -119.0054263,
+        "elevation_m": 1241.207
+    },
+    "N236": {
+        "network": "3M",
+        "latitude": 39.81416079,
+        "longitude": -119.0038456,
+        "elevation_m": 1243.781
+    },
+    "N237": {
+        "network": "3M",
+        "latitude": 39.80690393,
+        "longitude": -119.0052669,
+        "elevation_m": 1238.092
+    },
+    "N238": {
+        "network": "3M",
+        "latitude": 39.7997029,
+        "longitude": -119.0081704,
+        "elevation_m": 1231.201
+    },
+    "N239": {
+        "network": "3M",
+        "latitude": 39.80007954,
+        "longitude": -119.0077552,
+        "elevation_m": 1233.114
+    },
+    "N240": {
+        "network": "3M",
+        "latitude": 39.80289176,
+        "longitude": -119.0073607,
+        "elevation_m": 1233.749
+    }
+}
